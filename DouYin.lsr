@@ -1,0 +1,62 @@
+[Rule]
+#!name=DouYin 抖音分流
+# NOTE: 原地址 https://rule.kelee.one/Loon/DouYin.lsr 返回 403 (policy_default_denied) 无法获取，
+#       本文件按同类公开规则整合：catiz/loon_douyin_rule + fmz200/wool_scripts + 社区抓包补充
+# MERGED: 2026-12-03
+
+# ===== 关键词（覆盖字节系子域） =====
+DOMAIN-KEYWORD,byte
+DOMAIN-KEYWORD,douyin
+DOMAIN-KEYWORD,huoshan
+DOMAIN-KEYWORD,ixigua
+DOMAIN-KEYWORD,toutiao
+DOMAIN-KEYWORD,aweme
+DOMAIN-KEYWORD,snssdk
+DOMAIN-KEYWORD,pstatp
+DOMAIN-KEYWORD,amemv
+DOMAIN-KEYWORD,zijieapi
+
+# ===== 核心 API / 账号 / 统计 =====
+DOMAIN-SUFFIX,amemv.com
+DOMAIN-SUFFIX,amemv.cn
+DOMAIN-SUFFIX,amemvugwave.com
+DOMAIN-SUFFIX,awemeuglang.com
+DOMAIN-SUFFIX,awemeughun.com
+DOMAIN-SUFFIX,snssdk.com
+DOMAIN-SUFFIX,snssdkvu.com
+DOMAIN-SUFFIX,pstatp.com
+DOMAIN-SUFFIX,sf3-ttcdn-tos.pstatp.com
+DOMAIN-SUFFIX,zijieapi.com
+DOMAIN-SUFFIX,ieshuodong.cn
+DOMAIN-SUFFIX,tiapi.cn
+DOMAIN-SUFFIX,bdurl.net
+DOMAIN-SUFFIX,ecombdapi.com
+DOMAIN-SUFFIX,ultracachenode.com
+DOMAIN-SUFFIX,iluckysf.net
+DOMAIN-SUFFIX,ugsdk.cn
+DOMAIN-SUFFIX,ixigua.com
+DOMAIN-SUFFIX,huoshan.com
+DOMAIN-SUFFIX,toutiao.com
+DOMAIN-SUFFIX,douyin.com
+DOMAIN-SUFFIX,douyincdn.com
+DOMAIN-SUFFIX,douyinliving.com
+DOMAIN-SUFFIX,douyinvod.com
+DOMAIN-SUFFIX,douyinpic.com
+DOMAIN-SUFFIX,bytecdn.com
+DOMAIN-SUFFIX,byteimg.com
+DOMAIN-SUFFIX,bytegecko.com
+DOMAIN-SUFFIX,byteeffecttos.com
+DOMAIN-SUFFIX,bytehwm.com
+DOMAIN-SUFFIX,bytecdn.xyz
+DOMAIN-SUFFIX,ecombdimg.com
+DOMAIN-SUFFIX,zjcdn.com
+DOMAIN-SUFFIX,gslbdns.com
+DOMAIN-SUFFIX,ksyuncdn.com
+DOMAIN-SUFFIX,cdnbuild.net
+DOMAIN-SUFFIX,qishui.com
+DOMAIN-SUFFIX,ndcpp.com
+DOMAIN-SUFFIX,cookicut.com
+DOMAIN-SUFFIX,wohst8.com
+DOMAIN-SUFFIX,aihst8.com
+DOMAIN-SUFFIX,bfcdnbf.com
+DOMAIN-SUFFIX,bdstatic.com
