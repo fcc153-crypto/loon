@@ -1,0 +1,17 @@
+[Rule]
+#!name=Quark 夸克网盘分流
+DOMAIN-SUFFIX,quark.cn,DIRECT
+DOMAIN-SUFFIX,quark.com,DIRECT
+DOMAIN-SUFFIX,myqcloud.com,DIRECT
+DOMAIN-SUFFIX,quark-cloud.com,DIRECT
+DOMAIN-SUFFIX,pan.quark.cn,DIRECT
+DOMAIN-SUFFIX,drive.quark.cn,DIRECT
+DOMAIN-SUFFIX,share.quark.cn,DIRECT
+DOMAIN-SUFFIX,qkcloudlink,DIRECT
+DOMAIN-SUFFIX,quarkapi.com,DIRECT
+DOMAIN-SUFFIX,quarkscan.cn,DIRECT
+DOMAIN-SUFFIX,kbot.quark.cn,DIRECT
+DOMAIN-SUFFIX,agent.quark.cn,DIRECT
+DOMAIN-KEYWORD,quark,DIRECT
+DOMAIN-KEYWORD,alicdn,DIRECT
+DOMAIN-KEYWORD,aliyuncdn,DIRECT
