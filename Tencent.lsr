@@ -2,6 +2,8 @@
 #!desc=腾讯系官方域名规则
 
 [Rule]
+DOMAIN-KEYWORD,qq
+DOMAIN-SUFFIX,weixin.qq.com
 DOMAIN-SUFFIX,apcdns.net
 DOMAIN-SUFFIX,cdn-go.cn
 DOMAIN-SUFFIX,dnspod.cn
