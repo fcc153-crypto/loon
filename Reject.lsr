@@ -1,0 +1,3 @@
+［rule］
+DOMAIN-SUFFIX,twinrdengine.com,REJECT
+DOMAIN-SUFFIX,tsyndicate.com,REJECT
